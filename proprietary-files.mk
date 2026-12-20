@@ -1,4 +1,4 @@
-# Copy rules for RE647C
+# Copy rules for dhaka
 PRODUCT_COPY_FILES += $(LOCAL_PATH)/proprietary/odm/bin/AudioTest:odm/bin/AudioTest \
     $(LOCAL_PATH)/proprietary/odm/bin/fm_tools:odm/bin/fm_tools \
     $(LOCAL_PATH)/proprietary/odm/bin/sharebufferTest:odm/bin/sharebufferTest \

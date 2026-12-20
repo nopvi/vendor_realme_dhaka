@@ -1,4 +1,4 @@
-# Vendor blobs for realme RMX5388 (RE647C)
+# Vendor blobs for realme RMX5388 (dhaka)
 
 Blobs are extracted from the unpacked vendor, odm and vendor_dlkm partitions.
 `proprietary-files.txt` lists every installed file; `proprietary-files.mk` maps each
