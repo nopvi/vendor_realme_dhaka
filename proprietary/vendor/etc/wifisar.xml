@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wifisar>
+    <project name="DHAKA">
+         <isStaApConcurrencySupported>1</isStaApConcurrencySupported>
+         <region name="Asia-IN">
+            <dsi1>1 1 1 1 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>3 3 1 2 2</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>1 1 1 1 1</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>5 5 3 4 4</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 1 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>3 3 1 2 2</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>1 1 1 1 1</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>5 5 3 4 4</dsi8><!-- 2.4G+5G，head，modem -->
+<!--             <wifi_head_sar>2,3,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,1</wifi_body_sar>
+            <gsm_wifi_head_sar>4,5,3,4</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>1,1,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="Asia-NoIN">
+            <dsi1>1 1 1 1 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>3 3 1 2 2</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>1 1 1 1 1</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>5 5 3 4 4</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 1 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>3 3 1 2 2</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>1 1 1 1 1</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>5 5 3 4 4</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>2,3,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,1</wifi_body_sar>
+            <gsm_wifi_head_sar>4,5,3,4</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>1,1,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="TH-VN">
+            <dsi1>1 1 1 2 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>1 1 1 2 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>8 8 7 6 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 1 2 1</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 2 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>1 1 1 2 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>8 8 7 6 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 1 2 1</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,1,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,2</wifi_body_sar>
+            <gsm_wifi_head_sar>1,1,1,2</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,8,7,6</gsm_wifi_body_sar> -->
+        </region>
+        <region name="VDF">
+            <dsi1>1 1 1 2 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>1 1 1 2 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>8 8 7 6 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 1 2 1</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 2 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>1 1 1 2 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>8 8 7 6 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 1 2 1</dsi8><!-- 2.4G+5G，head，modem -->
+<!--             <wifi_head_sar>1,1,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,2</wifi_body_sar>
+            <gsm_wifi_head_sar>1,1,1,2</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,8,7,6</gsm_wifi_body_sar> -->
+        </region>
+        <region name="EU">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>3 3 1 1 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>3 3 1 1 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,3,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>3 3 1 1 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>3 3 1 1 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,3,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL-EU">
+            <dsi1>1 1 1 2 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>1 1 1 2 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>8 8 7 6 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 1 2 1</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 2 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>1 1 1 2 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>8 8 7 6 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 1 2 1</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,1,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,2</wifi_body_sar>
+            <gsm_wifi_head_sar>1,1,1,2</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,8,7,6</gsm_wifi_body_sar> -->
+        </region>
+       <region name="GLOBAL-FCC">
+            <dsi1>3 3 3 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>3 3 3 3 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>9 9 9 8 4</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>9 9 9 9 7</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>3 3 3 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>3 3 3 3 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>9 9 9 8 4</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>9 9 9 9 7</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,3,3,3</wifi_head_sar>
+            <wifi_body_sar>0,3,3,2</wifi_body_sar>
+            <gsm_wifi_head_sar>7,9,9,9</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>4,9,9,8</gsm_wifi_body_sar> -->
+        </region>
+       <region name="ALL">
+            <dsi1>1 1 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>5 5 3 2 2</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 127 127 2</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>5 5 3 2 2</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 127 127 2</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,1,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>2,1,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>2,5,3,2</gsm_wifi_body_sar> -->
+        </region>
+    </project>
+    <project name="LATTE-T">
+         <isStaApConcurrencySupported>1</isStaApConcurrencySupported>
+         <region name="Asia-IN">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 2 1 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 3 2 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>4 4 5 5 5</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 2 1 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 3 2 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>4 4 5 5 5</dsi8><!-- 2.4G+5G，head，modem -->
+ <!--           <wifi_head_sar>1,0,2,1</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>5,4,5,5</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,3,2</gsm_wifi_body_sar> -->
+        </region>
+        <region name="Asia-NoIN">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 2 1 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 3 2 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>4 4 5 5 5</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 2 1 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 3 2 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>4 4 5 5 5</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,0,2,1</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>5,4,5,5</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,3,2</gsm_wifi_body_sar> -->
+        </region>
+        <region name="TH-VN">
+            <dsi1>127 127 2 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>7 7 10 8 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 3 3 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 2 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>7 7 10 8 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 3 3 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,2,2</wifi_body_sar>
+            <gsm_wifi_head_sar>0,1,3,3</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,7,10,8</gsm_wifi_body_sar> -->
+        </region>
+        <region name="VDF">
+            <dsi1>127 127 2 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>7 7 10 8 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 3 3 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 2 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>7 7 10 8 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 3 3 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,2,2</wifi_body_sar>
+            <gsm_wifi_head_sar>0,1,3,3</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,7,10,8</gsm_wifi_body_sar> -->
+        </region>
+        <region name="EU">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 127 127 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 127 127 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,0,0</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 127 127 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 127 127 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,0,0</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL-EU">
+            <dsi1>127 127 2 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>7 7 10 8 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 3 3 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 2 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>7 7 10 8 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 3 3 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,2,2</wifi_body_sar>
+            <gsm_wifi_head_sar>0,1,3,3</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,7,10,8</gsm_wifi_body_sar> -->
+        </region>
+       <region name="GLOBAL-FCC">
+            <dsi1>3 3 3 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 3 1 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>6 6 10 8 2</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>4 4 5 5 5</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>3 3 3 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 3 1 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>6 6 10 8 2</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>4 4 5 5 5</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,0,3,1</wifi_head_sar>
+            <wifi_body_sar>0,3,3,2</wifi_body_sar>
+            <gsm_wifi_head_sar>5,4,5,5</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>2,6,10,8</gsm_wifi_body_sar> -->
+        </region>
+       <region name="ALL">
+            <dsi1>1 1 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>5 5 3 2 2</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 127 127 2</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>5 5 3 2 2</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 127 127 2</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,1,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>2,1,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>2,5,3,2</gsm_wifi_body_sar> -->
+        </region>
+    </project>
+    <project name="DHAKA-A">
+         <isStaApConcurrencySupported>1</isStaApConcurrencySupported>
+         <region name="Asia-IN">
+            <dsi1>1 1 1 1 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>3 3 1 2 2</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>1 1 1 1 1</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>5 5 3 4 4</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 1 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>3 3 1 2 2</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>1 1 1 1 1</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>5 5 3 4 4</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>2,3,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,1</wifi_body_sar>
+            <gsm_wifi_head_sar>4,5,3,4</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>1,1,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="Asia-NoIN">
+            <dsi1>1 1 1 1 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>3 3 1 2 2</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>1 1 1 1 1</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>5 5 3 4 4</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 1 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>3 3 1 2 2</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>1 1 1 1 1</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>5 5 3 4 4</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>2,3,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,1</wifi_body_sar>
+            <gsm_wifi_head_sar>4,5,3,4</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>1,1,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="TH-VN">
+            <dsi1>1 1 1 2 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>1 1 1 2 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>8 8 7 6 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 1 2 1</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 2 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>1 1 1 2 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>8 8 7 6 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 1 2 1</dsi8><!-- 2.4G+5G，head，modem -->
+ <!--           <wifi_head_sar>1,1,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,2</wifi_body_sar>
+            <gsm_wifi_head_sar>1,1,1,2</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,8,7,6</gsm_wifi_body_sar> -->
+        </region>
+        <region name="VDF">
+            <dsi1>1 1 1 2 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>1 1 1 2 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>8 8 7 6 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 1 2 1</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 2 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>1 1 1 2 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>8 8 7 6 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 1 2 1</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,1,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,2</wifi_body_sar>
+            <gsm_wifi_head_sar>1,1,1,2</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,8,7,6</gsm_wifi_body_sar> -->
+        </region>
+        <region name="EU">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>3 3 1 1 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>3 3 1 1 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,3,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>3 3 1 1 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>3 3 1 1 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,3,1,1</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL-EU">
+            <dsi1>1 1 1 2 1</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>1 1 1 2 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>8 8 7 6 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 1 2 1</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 1 2 1</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>1 1 1 2 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>8 8 7 6 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 1 2 1</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,1,1,2</wifi_head_sar>
+            <wifi_body_sar>1,1,1,2</wifi_body_sar>
+            <gsm_wifi_head_sar>1,1,1,2</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,8,7,6</gsm_wifi_body_sar> -->
+        </region>
+       <region name="GLOBAL-FCC">
+            <dsi1>3 3 3 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>3 3 3 3 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>9 9 9 8 4</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>9 9 9 9 7</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>3 3 3 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>3 3 3 3 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>9 9 9 8 4</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>9 9 9 9 7</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,3,3,3</wifi_head_sar>
+            <wifi_body_sar>0,3,3,2</wifi_body_sar>
+            <gsm_wifi_head_sar>7,9,9,9</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>4,9,9,8</gsm_wifi_body_sar> -->
+        </region>
+       <region name="ALL">
+            <dsi1>1 1 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>5 5 3 2 2</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 127 127 2</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>5 5 3 2 2</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 127 127 2</dsi8><!-- 2.4G+5G，head，modem -->
+ <!--           <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,1,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>2,1,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>2,5,3,2</gsm_wifi_body_sar> -->
+        </region>
+    </project>
+    <project name="LATTE-M">
+         <isStaApConcurrencySupported>1</isStaApConcurrencySupported>
+         <region name="Asia-IN">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 2 1 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 3 2 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>4 4 5 5 5</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 2 1 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 3 2 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>4 4 5 5 5</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,0,2,1</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>5,4,5,5</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,3,2</gsm_wifi_body_sar> -->
+        </region>
+        <region name="Asia-NoIN">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 2 1 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 3 2 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>4 4 5 5 5</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 2 1 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 3 2 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>4 4 5 5 5</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,0,2,1</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>5,4,5,5</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,3,2</gsm_wifi_body_sar> -->
+        </region>
+        <region name="TH-VN">
+            <dsi1>127 127 2 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>7 7 10 8 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 3 3 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 2 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>7 7 10 8 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 3 3 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,2,2</wifi_body_sar>
+            <gsm_wifi_head_sar>0,1,3,3</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,7,10,8</gsm_wifi_body_sar> -->
+        </region>
+        <region name="VDF">
+            <dsi1>127 127 2 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>7 7 10 8 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 3 3 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 2 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>7 7 10 8 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 3 3 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,2,2</wifi_body_sar>
+            <gsm_wifi_head_sar>0,1,3,3</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,7,10,8</gsm_wifi_body_sar> -->
+        </region>
+        <region name="EU">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 127 127 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 127 127 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,0,0</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL">
+            <dsi1>127 127 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>127 127 127 127 127</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>127 127 127 127 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>127 127 127 127 127</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>127 127 127 127 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>0,0,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>0,0,0,0</gsm_wifi_body_sar> -->
+        </region>
+        <region name="GLOBAL-EU">
+            <dsi1>127 127 2 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>7 7 10 8 3</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 3 3 127</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>127 127 2 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>7 7 10 8 3</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 3 3 127</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,0,2,2</wifi_body_sar>
+            <gsm_wifi_head_sar>0,1,3,3</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>3,7,10,8</gsm_wifi_body_sar> -->
+        </region>
+       <region name="GLOBAL-FCC">
+            <dsi1>3 3 3 2 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 3 3 1</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>6 6 10 8 2</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>4 4 5 5 5</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>3 3 3 2 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 3 3 1</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>6 6 10 8 2</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>4 4 5 5 5</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>1,0,3,3</wifi_head_sar>
+            <wifi_body_sar>0,3,3,2</wifi_body_sar>
+            <gsm_wifi_head_sar>5,4,5,5</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>2,6,10,8</gsm_wifi_body_sar> -->
+        </region>
+       <region name="ALL">
+            <dsi1>1 1 127 127 127</dsi1><!-- 2.4G‖5G，body -->
+            <dsi2>127 127 127 127 127</dsi2><!-- 2.4G‖5G，head -->
+            <dsi3>5 5 3 2 2</dsi3><!-- 2.4G‖5G，body，modem -->
+            <dsi4>1 1 127 127 2</dsi4><!-- 2.4G‖5G，head，modem -->
+            <dsi5>1 1 127 127 127</dsi5><!-- 2.4G+5G，body -->
+            <dsi6>127 127 127 127 127</dsi6><!-- 2.4G+5G，head -->
+            <dsi7>5 5 3 2 2</dsi7><!-- 2.4G+5G，body，modem -->
+            <dsi8>1 1 127 127 2</dsi8><!-- 2.4G+5G，head，modem -->
+<!--            <wifi_head_sar>0,0,0,0</wifi_head_sar>
+            <wifi_body_sar>0,1,0,0</wifi_body_sar>
+            <gsm_wifi_head_sar>2,1,0,0</gsm_wifi_head_sar>
+            <gsm_wifi_body_sar>2,5,3,2</gsm_wifi_body_sar> -->
+        </region>
+    </project>
+</wifisar>

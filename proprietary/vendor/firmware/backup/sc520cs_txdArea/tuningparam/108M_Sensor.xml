@@ -1,0 +1,677 @@
+<root> 
+  <Triggers name="01_108_full_sensor"> 
+    <Trigger start="0" end="0" para="face" name=""> 
+      <Trigger start="-600" end="900" para="bv" name=""> 
+        <Trigger start="0" end="7680" para="gain" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="9999" para="final_face_backlight" name="region0">0</Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="9998" para="final_face_backlight" name="region1">1</Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="7680" end="15360" para="gain" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="10000" para="final_face_backlight" name="region2">2</Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="9999" para="final_face_backlight" name="region3">3</Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger>  
+      <Trigger start="900" end="1600" para="bv" name=""> 
+        <Trigger start="0" end="385" para="gain" name=""> 
+          <Trigger start="0" end="15000" para="evd" name=""> 
+            <Trigger start="0" end="9998" para="final_face_backlight" name="region4">4</Trigger> 
+          </Trigger>  
+          <Trigger start="15000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="9997" para="final_face_backlight" name="region5">5</Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="385" end="15360" para="gain" name=""> 
+          <Trigger start="0" end="12000" para="evd" name=""> 
+            <Trigger start="0" end="9999" para="final_face_backlight" name="region6">6</Trigger> 
+          </Trigger>  
+          <Trigger start="12000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="9998" para="final_face_backlight" name="region7">7</Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger> 
+    </Trigger>  
+    <Trigger start="1" end="1" para="face" name=""> 
+      <Trigger start="-600" end="900" para="bv" name=""> 
+        <Trigger start="0" end="7680" para="gain" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region8">8</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region9">9</Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region10">10</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region11">11</Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="7680" end="15360" para="gain" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region12">12</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region13">13</Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region14">14</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region15">15</Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger>  
+      <Trigger start="900" end="1600" para="bv" name=""> 
+        <Trigger start="0" end="385" para="gain" name=""> 
+          <Trigger start="0" end="3000" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region16">16</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region17">17</Trigger> 
+          </Trigger>  
+          <Trigger start="3000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region18">18</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region19">19</Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="385" end="15360" para="gain" name=""> 
+          <Trigger start="0" end="3000" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region20">20</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region21">21</Trigger> 
+          </Trigger>  
+          <Trigger start="3000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name="region22">22</Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name="region23">23</Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger> 
+    </Trigger> 
+  </Triggers>  
+  <Triggers name="02_izoom"> 
+    <Trigger start="0" end="0" para="face" name=""> 
+      <Trigger start="-600" end="600" para="bv" name=""> 
+        <Trigger start="0" end="8000" para="iso" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region0">0</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region1">1</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region2">2</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region3">3</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region4">4</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region5">5</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region6">6</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region7">7</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region8">8</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region9">9</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region10">10</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region11">11</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="8000" end="16000" para="iso" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region12">12</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region13">13</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region14">14</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region15">15</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region16">16</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region17">17</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region18">18</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region19">19</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region20">20</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region21">21</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region22">22</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region23">23</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger>  
+      <Trigger start="600" end="1600" para="bv" name=""> 
+        <Trigger start="0" end="800" para="iso" name=""> 
+          <Trigger start="0" end="60000" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region24">24</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region25">25</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region26">26</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="522240" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region27">27</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region28">28</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region29">29</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="60000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region30">30</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region31">31</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region32">32</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="522240" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region33">33</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region34">34</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region35">35</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="800" end="16000" para="iso" name=""> 
+          <Trigger start="0" end="3000" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region36">36</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region37">37</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region38">38</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region39">39</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region40">40</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region41">41</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="3000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region42">42</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region43">43</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region44">44</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region45">45</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region46">46</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region47">47</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger> 
+    </Trigger>  
+    <Trigger start="1" end="1" para="face" name=""> 
+      <Trigger start="-600" end="600" para="bv" name=""> 
+        <Trigger start="0" end="8000" para="iso" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region48">48</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region49">49</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region50">50</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region51">51</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region52">52</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region53">53</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region54">54</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region55">55</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region56">56</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region57">57</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region58">58</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region59">59</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="8000" end="16000" para="iso" name=""> 
+          <Trigger start="0" end="512" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region60">60</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region61">61</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region62">62</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region63">63</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region64">64</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region65">65</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="512" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region66">66</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region67">67</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region68">68</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region69">69</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region70">70</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region71">71</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger>  
+      <Trigger start="600" end="1600" para="bv" name=""> 
+        <Trigger start="0" end="800" para="iso" name=""> 
+          <Trigger start="0" end="60000" para="evd" name=""> 
+            <Trigger start="0" end="120" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region72">72</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region73">73</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region74">74</Trigger> 
+            </Trigger>  
+            <Trigger start="120" end="522240" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region75">75</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region76">76</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region77">77</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="60000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region78">78</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region79">79</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region80">80</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="522240" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region81">81</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region82">82</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region83">83</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger>  
+        <Trigger start="800" end="16000" para="iso" name=""> 
+          <Trigger start="0" end="5000" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region84">84</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region85">85</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region86">86</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region87">87</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region88">88</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region89">89</Trigger> 
+            </Trigger> 
+          </Trigger>  
+          <Trigger start="5000" end="65535" para="evd" name=""> 
+            <Trigger start="0" end="384" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region90">90</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region91">91</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region92">92</Trigger> 
+            </Trigger>  
+            <Trigger start="384" end="65535" para="final_face_backlight" name=""> 
+              <Trigger start="0" end="3" para="zoom_ratio" name="region93">93</Trigger>  
+              <Trigger start="3" end="6" para="zoom_ratio" name="region94">94</Trigger>  
+              <Trigger start="6" end="9" para="zoom_ratio" name="region95">95</Trigger> 
+            </Trigger> 
+          </Trigger> 
+        </Trigger> 
+      </Trigger> 
+    </Trigger> 
+  </Triggers>  
+  <ConstData> 
+    <Parameter index="" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">58</Parameter> 
+  </ConstData>  
+  <Parameters name="01_108_full_sensor"> 
+    <Parameter index="0" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="0" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="1" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="1" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="2" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="2" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="3" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="3" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="4" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="4" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter> 
+    </Parameter>  
+    <Parameter index="5" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="5" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="6" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="6" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="7" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="7" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="8" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="8" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="9" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="9" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="10" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="10" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="11" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="11" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="12" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="12" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="13" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="13" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="14" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="14" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="15" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="15" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="16" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="16" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="17" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="17" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter> 
+    </Parameter>  
+    <Parameter index="18" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="18" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="19" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="19" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="20" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="20" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="21" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="21" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="22" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="22" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter>  
+    <Parameter index="23" name="name1" des="description" level="1" range="[0,100]" type="int" length="1"> 
+      <Parameter index="23" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter> 
+    </Parameter> 
+  </Parameters>  
+  <Parameters name="02_izoom">
+    <Parameter index="0" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="0" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="1" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="1" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="2" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="2" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="3" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="3" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="4" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="4" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="5" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="5" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="6" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="6" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="7" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="7" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="8" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="8" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="9" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="9" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="10" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="10" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="11" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="11" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="12" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="12" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="13" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="13" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="14" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="14" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="15" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="15" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="16" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="16" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="17" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="17" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="18" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="18" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="19" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="19" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="20" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="20" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="21" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="21" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="22" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="22" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="23" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="23" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="24" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="24" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="25" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="25" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter>
+    </Parameter>
+    <Parameter index="26" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="26" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter>
+    </Parameter>
+    <Parameter index="27" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="27" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="28" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="28" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter>
+    </Parameter>
+    <Parameter index="29" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="29" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter>
+    </Parameter>
+    <Parameter index="30" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="30" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="31" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="31" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="32" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="32" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="33" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="33" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="34" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="34" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="35" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="35" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="36" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="36" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="37" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="37" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="38" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="38" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="39" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="39" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="40" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="40" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="41" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="41" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="42" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="42" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="43" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="43" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="44" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="44" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="45" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="45" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="46" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="46" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="47" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="47" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="48" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="48" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="49" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="49" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="50" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="50" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="51" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="51" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="52" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="52" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="53" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="53" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="54" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="54" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="55" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="55" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="56" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="56" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="57" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="57" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="58" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="58" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="59" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="59" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="60" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="60" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="61" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="61" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="62" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="62" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="63" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="63" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="64" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="64" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="65" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="65" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="66" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="66" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="67" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="67" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="68" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="68" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="69" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="69" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="70" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="70" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="71" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="71" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="72" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="72" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="73" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="73" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="74" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="74" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="75" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="75" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="76" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="76" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter>
+    </Parameter>
+    <Parameter index="77" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="77" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">1</Parameter>
+    </Parameter>
+    <Parameter index="78" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="78" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="79" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="79" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="80" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="80" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="81" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="81" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="82" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="82" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="83" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="83" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="84" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="84" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="85" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="85" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="86" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="86" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="87" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="87" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="88" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="88" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="89" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="89" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="90" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="90" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="91" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="91" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="92" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="92" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="93" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="93" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="94" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="94" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+    <Parameter index="95" name="name1" des="description" level="1" range="[0,100]" type="int" length="0">
+      <Parameter index="95" name="name1" des="description" level="1" range="[0,100]" type="int" length="1">0</Parameter>
+    </Parameter>
+  </Parameters> 
+</root>

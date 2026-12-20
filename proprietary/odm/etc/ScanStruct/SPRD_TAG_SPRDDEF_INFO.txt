@@ -1,0 +1,2 @@
+SPRD_DEF_Tag path = /work/jenkins_dailybuild_slave/000o/workspace/UMS9230_16_latte_M_upgrade_Hash_Build/vendor/vendor/sprd/modules/libcamera/iss/ISSFrame/ISSFrame.h
+

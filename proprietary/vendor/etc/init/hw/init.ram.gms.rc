@@ -1,0 +1,267 @@
+# SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
+# SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
+
+#    All memory configuration as following, which include ZRAM, LMK, RTCC,
+# KSM, and some memory properties. The configurations parameters could
+# auto-adaptive according to memory size.
+#    The Value of property ro.vendor.ramconfig should be {ro.boot.ddrssize} / 256, but if diff
+# ro.boot.ddrsize use the same memory configuration parameters, the Value ro.vendor.ramconfig
+# should be the same. such as 1024M, 1536M use the same configurations parameters.
+#
+#    NOTE : IF Add new ro.vendor.ramconfig, PLEASE copy the configurations
+#
+# between BEGIN line and  END line, Then change the parameters that you want.
+
+#Set LMK swap_free_low_percentage for high_performance_device
+on early-init && property:ro.boot.ddrsize=3072M && property:ro.vendor.native_version=
+    setprop ro.lmk.swap_free_low_percentage 20
+    setprop ro.vendor.lmk.foreground_app_threshold 15
+on early-init && property:ro.boot.ddrsize=4096M && property:ro.vendor.native_version=
+    setprop ro.lmk.swap_free_low_percentage 20
+    setprop ro.vendor.lmk.foreground_app_threshold 15
+    setprop ro.lmk.mem_available_low 1400
+on early-init && property:ro.boot.ddrsize=6144M && property:ro.vendor.native_version=
+    setprop ro.lmk.swap_free_low_percentage 20
+    setprop ro.lmk.mem_available_low 1800
+on early-init && property:ro.boot.ddrsize=8192M && property:ro.vendor.native_version=
+    setprop ro.lmk.swap_free_low_percentage 20
+    setprop ro.lmk.mem_available_low 2300
+
+#Disable pgsize_migration only for L6-go_a32b_2g
+on early-init && property:ro.boot.ddrsize=2048M && property:ro.vendor.native_version=
+    write /sys/kernel/mm/pgsize_migration/enabled 0
+
+on boot && property:ro.vendor.native_version=
+#Disable huge page
+    write /sys/kernel/mm/transparent_hugepage/enabled never
+
+# Table ro.boot.ddrsize mapping to ro.vendor.ramconfig
+on property:ro.boot.ddrsize=1024M && property:ro.vendor.native_version=
+    setprop ro.vendor.ramconfig 4
+on property:ro.boot.ddrsize=2048M && property:ro.vendor.native_version=
+    setprop ro.vendor.ramconfig 4
+
+on property:ro.boot.ddrsize=3072M && property:ro.vendor.native_version=
+    setprop ro.vendor.ramconfig 12
+    setprop persist.sys.anti_aging.enabled false
+on property:ro.boot.ddrsize=4096M && property:ro.vendor.native_version=
+    setprop persist.sys.anti_aging.enabled false
+    setprop ro.vendor.ramconfig 12
+
+on property:ro.boot.ddrsize=6144M && property:ro.vendor.native_version=
+    setprop ro.vendor.ramconfig 24
+on property:ro.boot.ddrsize=8192M && property:ro.vendor.native_version=
+    setprop ro.vendor.ramconfig 24
+
+# set disksize on latte
+on property:ro.boot.ddrsize=1024M && property:ro.boot.hardware=ums9230_latte 
+    write /sys/block/zram0/disksize 820M
+on property:ro.boot.ddrsize=2048M && property:ro.boot.hardware=ums9230_latte
+    write /sys/block/zram0/disksize 1820M
+on property:ro.boot.ddrsize=3072M && property:ro.boot.hardware=ums9230_latte
+    write /sys/block/zram0/disksize 2500M
+    setprop persist.sys.unisoc.compaction.disable true
+
+on property:ro.boot.ddrsize=4096M && property:ro.boot.hardware=ums9230_latte
+    write /sys/block/zram0/disksize 2633M
+    setprop persist.sys.unisoc.compaction.disable true
+
+on property:ro.boot.ddrsize=6144M && property:ro.boot.hardware=ums9230_latte
+    write /sys/block/zram0/disksize 3576M
+    setprop persist.sys.unisoc.compaction.disable true
+
+on property:ro.boot.ddrsize=8192M && property:ro.boot.hardware=ums9230_latte
+    write /sys/block/zram0/disksize 4823M
+    setprop persist.sys.unisoc.compaction.disable true
+
+#set comp_algorithm on latte
+on property:ro.boot.ddrsize=4096M && property:ro.boot.hardware=ums9230_dhaka && property:ro.product.device=RE60BA
+    write /sys/block/zram0/comp_algorithm zstd
+    write /sys/block/zram0/disksize 2633M
+
+# set disksize on dhaka
+on property:ro.boot.ddrsize=1024M && property:ro.boot.hardware=ums9230_dhaka
+    write /sys/block/zram0/comp_algorithm zstd
+    write /sys/block/zram0/disksize 820M
+on property:ro.boot.ddrsize=2048M && property:ro.boot.hardware=ums9230_dhaka
+    write /sys/block/zram0/comp_algorithm zstd
+    write /sys/block/zram0/disksize 1820M
+
+on property:ro.boot.ddrsize=3072M && property:ro.boot.hardware=ums9230_dhaka
+    write /sys/block/zram0/comp_algorithm zstd
+    write /sys/block/zram0/disksize 1935M
+    setprop persist.sys.unisoc.compaction.disable true
+
+on property:ro.boot.ddrsize=4096M && property:ro.boot.hardware=ums9230_dhaka
+    write /sys/block/zram0/comp_algorithm zstd
+    write /sys/block/zram0/disksize 2633M
+    setprop persist.sys.unisoc.compaction.disable true
+
+on property:ro.boot.ddrsize=6144M && property:ro.boot.hardware=ums9230_dhaka
+    write /sys/block/zram0/comp_algorithm zstd
+    write /sys/block/zram0/disksize 3576M
+    setprop persist.sys.unisoc.compaction.disable true
+
+on property:ro.boot.ddrsize=8192M && property:ro.boot.hardware=ums9230_dhaka
+    write /sys/block/zram0/comp_algorithm zstd
+    write /sys/block/zram0/disksize 4823M
+    setprop persist.sys.unisoc.compaction.disable true
+
+######## ramconfig=4,8 memory parameter configurations BEGIN #######
+on property:ro.vendor.ramconfig=4 && property:ro.vendor.native_version=
+#Set LMK watermark as {72M,90M,108M,126M,144M,180MB}
+    setprop ro.vendor.lmk.adj "0,100,200,250,900,950"
+    setprop ro.vendor.lmk.minfree "13824,23040,27648,32256,36864,46080"
+    setprop ro.vendor.lmk.customize_minfree true
+#Set LMK watermark as {72M,90M}
+    setprop ro.vendor.lmk.min.memfree 18432
+    setprop ro.vendor.lmk.low.memfree 23040
+
+#Enable watermark_boost on low memory device, default 15,000
+     write /proc/sys/vm/watermark_boost_factor 10000
+
+######## ramconfig=4,8 memory parameter configurations END #########
+
+
+######## ramconfig=12,16 memory parameter configurations BEGIN #######
+on property:ro.vendor.ramconfig=12 && property:ro.vendor.native_version=
+#Set LMK watermark as {108MB,135MB,162MB,189MB,324MB,472MB}
+    setprop ro.vendor.lmk.adj "0,100,200,250,900,950"
+    setprop ro.vendor.lmk.minfree "27648,34560,41472,48384,82944,120960"
+    setprop ro.vendor.lmk.customize_minfree true
+#Set LMK watermark as {108MB,135MB}
+    setprop ro.vendor.lmk.min.memfree 27648
+    setprop ro.vendor.lmk.low.memfree 34560
+
+#Disable watermark_boost on low memory device, default 15,000
+     write /proc/sys/vm/watermark_boost_factor 0
+
+######## ramconfig=12,16 memory parameter configurations END #########
+
+
+######## ramconfig=24,32 memory parameter configurations BEGIN #######
+on property:ro.vendor.ramconfig=24 && property:ro.vendor.native_version=
+#Set LMK watermark as {108MB,135MB,162MB,189MB,324MB,472MB}
+    setprop ro.vendor.lmk.adj "0,100,200,250,900,950"
+    setprop ro.vendor.lmk.minfree "27648,34560,41472,48384,82944,120960"
+    setprop ro.vendor.lmk.customize_minfree true
+#Set LMK watermark as {108MB,135MB}
+    setprop ro.vendor.lmk.min.memfree 27648
+    setprop ro.vendor.lmk.low.memfree 34560
+
+#follow ums9621_1h10 board
+#Enable watermark_boost, use default 15,000
+    write /proc/sys/vm/watermark_boost_factor 10000
+
+######## ramconfig=24,32 memory parameter configurations END #########
+
+on property:sys.boot_completed=1 && property:ro.vendor.native_version=
+#Enable ZRAM
+    write /proc/sys/vm/swappiness 150
+    write /proc/sys/vm/page-cluster  0
+# qogirl6 gms rc
+#    12760494 / init.kernel.post_boot-lahaina.sh
+#    echo 0 > /proc/sys/vm/page-cluster
+#    echo 500 > /dev/memcg/system/memory.app_score
+#    echo systemserver > /dev/memcg/system/memory.name
+    write /dev/memcg/system/memory.app_score 500
+    write /dev/memcg/system/memory.name systemserver
+    write /sys/block/zram0/use_dedup 1
+    write /sys/block/zram0/max_comp_streams 7
+    write /sys/block/zram0/comp_algorithm   zstd
+    swapon_all /vendor/etc/fstab.enableswap
+
+#Enable enhance meminfo only for arm64
+    write sys/module/unisoc_mm_emem/parameters/enable 1
+
+#Set latte watermark_scale and set read_ahead_kb value 16 for 4G dm-* device
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=4 && property:ro.boot.hardware=ums9230_latte
+    write /proc/sys/vm/watermark_scale_factor 48
+    write /proc/sys/vm/min_free_kbytes 10572
+    write /proc/sys/vm/watermark_boost_factor 0
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.boot.hardware=ums9230_latte
+    write /proc/sys/vm/watermark_scale_factor 48
+    write /proc/sys/vm/watermark_boost_factor 0
+    write /sys/block/mmcblk0/queue/read_ahead_kb 16
+    write /sys/block/dm-0/queue/read_ahead_kb 16
+    write /sys/block/dm-1/queue/read_ahead_kb 16
+    write /sys/block/dm-2/queue/read_ahead_kb 16
+    write /sys/block/dm-3/queue/read_ahead_kb 16
+    write /sys/block/dm-4/queue/read_ahead_kb 16
+    write /sys/block/dm-5/queue/read_ahead_kb 16
+    write /sys/block/dm-6/queue/read_ahead_kb 16
+    write /sys/block/dm-7/queue/read_ahead_kb 16
+    write /sys/block/dm-8/queue/read_ahead_kb 16
+    write /sys/block/dm-9/queue/read_ahead_kb 16
+    write /sys/block/dm-10/queue/read_ahead_kb 16
+    write /sys/block/dm-11/queue/read_ahead_kb 16
+    write /sys/block/dm-12/queue/read_ahead_kb 16
+    write /sys/block/dm-13/queue/read_ahead_kb 16
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.boot.hardware=ums9230_latte && property:ro.boot.ddrsize=3072M
+    write /proc/sys/vm/watermark_scale_factor 82
+    write /proc/sys/vm/min_free_kbytes 8700
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=24 && property:ro.boot.hardware=ums9230_latte
+    write /proc/sys/vm/watermark_scale_factor 48
+    write /proc/sys/vm/watermark_boost_factor 0
+
+#Set dhaka watermark_scale and set read_ahead_kb value 16 for 4G dm-* device
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=4 && property:ro.boot.hardware=ums9230_dhaka
+    write /proc/sys/vm/watermark_scale_factor 48
+    write /proc/sys/vm/min_free_kbytes 10572
+    write /proc/sys/vm/watermark_boost_factor 0
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.boot.hardware=ums9230_dhaka
+    write /proc/sys/vm/watermark_scale_factor 48
+    write /proc/sys/vm/watermark_boost_factor 0
+    write /sys/block/mmcblk0/queue/read_ahead_kb 16
+    write /sys/block/dm-0/queue/read_ahead_kb 16
+    write /sys/block/dm-1/queue/read_ahead_kb 16
+    write /sys/block/dm-2/queue/read_ahead_kb 16
+    write /sys/block/dm-3/queue/read_ahead_kb 16
+    write /sys/block/dm-4/queue/read_ahead_kb 16
+    write /sys/block/dm-5/queue/read_ahead_kb 16
+    write /sys/block/dm-6/queue/read_ahead_kb 16
+    write /sys/block/dm-7/queue/read_ahead_kb 16
+    write /sys/block/dm-8/queue/read_ahead_kb 16
+    write /sys/block/dm-9/queue/read_ahead_kb 16
+    write /sys/block/dm-10/queue/read_ahead_kb 16
+    write /sys/block/dm-11/queue/read_ahead_kb 16
+    write /sys/block/dm-12/queue/read_ahead_kb 16
+    write /sys/block/dm-13/queue/read_ahead_kb 16
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.boot.hardware=ums9230_dhaka && property:ro.boot.ddrsize=3072M
+    write /proc/sys/vm/watermark_scale_factor 82
+    write /proc/sys/vm/min_free_kbytes 8700
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=24 && property:ro.boot.hardware=ums9230_dhaka
+    write /proc/sys/vm/watermark_scale_factor 48
+    write /proc/sys/vm/watermark_boost_factor 0
+
+#enable ZRAM for VTS
+on property:sys.boot_completed=1 && property:ro.product.product.name=gsi_arm64
+  swapon_all /vendor/etc/fstab.enableswap
+
+#Set watermark_scale
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=4 && property:ro.vendor.native_version=
+    write /proc/sys/vm/watermark_scale_factor 115
+    write /proc/sys/vm/min_free_kbytes 10572
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.vendor.native_version=
+    write /proc/sys/vm/watermark_scale_factor 140
+
+#Set watermark_scale
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=4 && property:ro.boot.hardware=ums9230_hulk
+    write /proc/sys/vm/watermark_scale_factor 115
+    write /proc/sys/vm/min_free_kbytes 10572
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.boot.hardware=ums9230_hulk
+    write /proc/sys/vm/watermark_scale_factor 10
+    write /proc/sys/vm/min_free_kbytes 8700
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=24 && property:ro.boot.hardware=ums9230_hulk
+    write /proc/sys/vm/watermark_scale_factor 10
+    write /proc/sys/vm/min_free_kbytes 8700
+
+#Set latte dhaka extra_free_kbytes
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.boot.hardware=ums9230_latte
+    write /proc/sys/vm/extra_free_kbytes 0
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=24 && property:ro.boot.hardware=ums9230_latte
+    write /proc/sys/vm/extra_free_kbytes 0
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=12 && property:ro.boot.hardware=ums9230_dhaka
+    write /proc/sys/vm/extra_free_kbytes 0
+on property:sys.boot_completed=1 && property:ro.vendor.ramconfig=24 && property:ro.boot.hardware=ums9230_dhaka
+    write /proc/sys/vm/extra_free_kbytes 0

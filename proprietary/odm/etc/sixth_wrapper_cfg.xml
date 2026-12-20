@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<sixth_wrapper_config>
+    <config_element name="sipa_ctl_prefix" left_ctl="" right_ctl="" description="sipa ctrl name prefix"/>
+    <config_element name="hpf" enable="0" frq1="109" frq2="53" chiptype1="9" chiptype2="10" 
+        description="set hpf feq"/>
+    <config_element name="vdd" enable="0" opt="0" battery_node="/sys/devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qcom,battery_charger/power_supply/battery/voltage_now"
+        vdd_step="10000" description="read vdd and set ad_hoc gain, vdd_step(mv)">
+        <value_map threshold="3700" ratio_value ="100,100" description="ad_hoc ratio"/>
+        <value_map threshold="3600" ratio_value ="90,90" description="ad_hoc ratio"/>
+        <value_map threshold="3500" ratio_value ="85,85" description="ad_hoc ratio"/>
+        <value_map threshold="3400" ratio_value ="80,80" description="ad_hoc ratio"/>
+        <value_map threshold="3300" ratio_value ="75,75" description="ad_hoc ratio"/>
+        <value_map threshold="3200" ratio_value ="70,70" description="ad_hoc ratio"/>
+        <value_map threshold="3100" ratio_value ="65,65" description="ad_hoc ratio"/>
+        <value_map threshold="3000" ratio_value ="60,60" description="ad_hoc ratio"/>
+        <value_map threshold="2900" ratio_value ="55,55" description="ad_hoc ratio"/>
+        <value_map threshold="2800" ratio_value ="50,50" description="ad_hoc ratio"/>
+        <value_map threshold="0" ratio_value ="45,45" description="ad_hoc ratio"/>
+    </config_element> 
+    <config_element name="timer_cfg" enable="0" description="enable timer"/>
+    <config_element name="debug_cfg" enable="0" description="debug config"/>
+    <config_element name="pvdd_limit_cfg" enable="0" description="enable pvdd limit"/>
+    <config_element name="update_param_cfg" cnt_num="60" description="fade in process count"/>
+    <config_element name="lp_protect_cfg" enable="0" description="turn on/off interval set lp value"/>
+    <config_element name="algo_val_set" enable="0" description="set algo param, eg, r0, f0"/>
+    <config_element name="lp_set" enable="0" description="Is init lp value"/>
+    <config_element name="pa_num" val="1" description="pa num"/>
+    <config_element name="n_pvdd" enable="0" chiptype="1" description="set n_pvdd for 8168"/>
+    <config_element name="splice_data" update_cnt_num="226" fade_time1="100" lk_time="26" delta_time="26"
+                                fade_io_at_time="50" ori_data_gain="100" description="lk_t(ms), delta_t(ms), at(ms)"/>
+</sixth_wrapper_config>

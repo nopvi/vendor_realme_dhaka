@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <version>20240318</version>
+    <brightnessDebug>0</brightnessDebug>
+    <config_gamma_space_max>53420</config_gamma_space_max>
+    <config_brightnessMaxFloat>0.8145516903478</config_brightnessMaxFloat>
+    <config_saleModeBrightnessMaxFloat>0.9518925518925</config_saleModeBrightnessMaxFloat>
+    <config_aodBrightnessHighFloat>0.389757254358</config_aodBrightnessHighFloat>
+    <config_aodBrightnessLowFloat>0.150447962345</config_aodBrightnessLowFloat>
+    <config_brightnessMinInt>13</config_brightnessMinInt>
+    <config_brightnessDefaultInt>1306</config_brightnessDefaultInt>
+    <config_brightness_ramp_rate_fast>4000</config_brightness_ramp_rate_fast>
+    <config_brightness_ramp_rate_slow>400</config_brightness_ramp_rate_slow>
+    <slider_animate_duration_auto_support>1</slider_animate_duration_auto_support>
+    <config_brightness_rate>
+        <item_f>0.5</item_f>
+        <item_f>0.06</item_f>
+    </config_brightness_rate>
+    <config_autoBrightnessLevels>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>8</item>
+        <item>12</item>
+        <item>20</item>
+        <item>33</item>
+        <item>55</item>
+        <item>90</item>
+        <item>105</item>
+        <item>148</item>
+        <item>245</item>
+        <item>403</item>
+        <item>665</item>
+        <item>1097</item>
+        <item>1808</item>
+        <item>2981</item>
+        <item>5000</item>
+        <item>6000</item>
+        <item>8000</item>
+        <item>8600</item>
+        <item>9000</item>
+        <item>10000</item>
+    </config_autoBrightnessLevels>
+    <config_autoBrightnessDisplayValuesNits>
+        <item_f>1.7</item_f>   <!-- 0-1 -->
+        <item_f>1.8</item_f>   <!-- 1-2 -->
+        <item_f>1.9</item_f>    <!-- 2-3 -->
+        <item_f>21.7</item_f>  <!-- 3-4 -->
+        <item_f>24.9</item_f>  <!-- 4-8 -->
+        <item_f>34</item_f>  <!-- 8-12 -->
+        <item_f>51</item_f>  <!-- 12-20 -->
+        <item_f>72</item_f>  <!-- 20-33 -->
+        <item_f>95</item_f>   <!-- 33-55 -->
+        <item_f>98</item_f>  <!-- 55-90 -->
+        <item_f>115</item_f>   <!-- 90-105 -->
+        <item_f>127</item_f>    <!-- 105-148 -->
+        <item_f>141</item_f>    <!-- 148-245 -->
+        <item_f>146</item_f> <!-- 245-403 -->
+        <item_f>157</item_f>  <!-- 403-665 -->
+        <item_f>177</item_f>  <!-- 665-1097 -->
+        <item_f>221</item_f>  <!-- 1097-1808 -->
+        <item_f>311</item_f>  <!-- 1808-2981 -->
+        <item_f>362</item_f>  <!-- 2981-5000 -->
+        <item_f>418</item_f>      <!-- 5000-6000 -->
+        <item_f>425</item_f>      <!-- 6000-8000 -->
+        <item_f>435</item_f>      <!-- 8000-8600 -->
+        <item_f>450</item_f>      <!-- 8600-9000 -->
+        <item_f>460</item_f>      <!-- 9000-10000 -->
+        <item_f>500</item_f>      <!-- 10000+ -->
+    </config_autoBrightnessDisplayValuesNits>
+    <config_screenBrightnessBacklight>
+        <item>1</item>
+        <item>4</item>
+        <item>8</item>
+        <item>12</item>
+        <item>16</item>
+        <item>20</item>
+        <item>24</item>
+        <item>32</item>
+        <item>40</item>
+        <item>48</item>
+        <item>56</item>
+        <item>64</item>
+        <item>72</item>
+        <item>80</item>
+        <item>88</item>
+        <item>96</item>
+        <item>104</item>
+        <item>112</item>
+        <item>120</item>
+        <item>128</item>
+        <item>136</item>
+        <item>144</item>
+        <item>152</item>
+        <item>160</item>
+        <item>192</item>
+        <item>256</item>
+        <item>416</item>
+        <item>576</item>
+        <item>896</item>
+        <item>1216</item>
+        <item>1536</item>
+        <item>1856</item>
+        <item>2176</item>
+        <item>2496</item>
+        <item>2816</item>
+        <item>2976</item>
+        <item>3056</item>
+        <item>3136</item>
+        <item>3216</item>
+        <item>3296</item>
+        <item>3336</item>
+        <item>3376</item>
+        <item>3416</item>
+        <item>3456</item>
+        <item>3496</item>
+        <item>3536</item>
+        <item>3576</item>
+        <item>3616</item>
+        <item>3656</item>
+        <item>3696</item>
+        <item>3760</item>
+        <item>3920</item>
+        <item>4095</item>
+    </config_screenBrightnessBacklight>
+    <config_screenBrightnessNits>
+        <item_f>1.8791357</item_f>
+        <item_f>1.8807964</item_f>
+        <item_f>1.8818042</item_f>
+        <item_f>1.8824356</item_f>
+        <item_f>1.8831187</item_f>
+        <item_f>1.8835274</item_f>
+        <item_f>1.8836677</item_f>
+        <item_f>1.8837085</item_f>
+        <item_f>1.8861741</item_f>
+        <item_f>2.0145679</item_f>
+        <item_f>2.015276</item_f>
+        <item_f>2.0162675</item_f>
+        <item_f>2.0176435</item_f>
+        <item_f>2.0179152</item_f>
+        <item_f>2.0182786</item_f>
+        <item_f>2.0182819</item_f>
+        <item_f>2.1469929</item_f>
+        <item_f>2.1476696</item_f>
+        <item_f>2.1477311</item_f>
+        <item_f>2.1484604</item_f>
+        <item_f>2.1485898</item_f>
+        <item_f>2.153873</item_f>
+        <item_f>2.2722473</item_f>
+        <item_f>2.276659</item_f>
+        <item_f>2.2836912</item_f>
+        <item_f>2.5376062</item_f>
+        <item_f>5.1988115</item_f>
+        <item_f>10.163532</item_f>
+        <item_f>27.454754</item_f>
+        <item_f>53.73978</item_f>
+        <item_f>89.212402</item_f>
+        <item_f>134.6189</item_f>
+        <item_f>188.46942</item_f>
+        <item_f>251.77019</item_f>
+        <item_f>322.81619</item_f>
+        <item_f>361.54037</item_f>
+        <item_f>381.17776</item_f>
+        <item_f>401.28998</item_f>
+        <item_f>422.34424</item_f>
+        <item_f>443.69284</item_f>
+        <item_f>451.38599</item_f>
+        <item_f>456.53894</item_f>
+        <item_f>461.32013</item_f>
+        <item_f>466.04684</item_f>
+        <item_f>470.82339</item_f>
+        <item_f>475.52551</item_f>
+        <item_f>480.24045</item_f>
+        <item_f>484.92767</item_f>
+        <item_f>489.62607</item_f>
+        <item_f>494.27939</item_f>
+        <item_f>501.73911</item_f>
+        <item_f>520.17963</item_f>
+        <item_f>535.67706</item_f>
+    </config_screenBrightnessNits>
+</root>
+

@@ -1,0 +1,22 @@
+service oplus_charger_hal_service /vendor/bin/hw/vendor.oplus.hardware.charger-service
+    class hal
+    user root
+    group system
+
+on property:sys.boot_completed=1
+    write /proc/ui_soc_decimal 1
+    chown root root /proc/charger_cycle
+    chown root root /sys/class/oplus_chg/battery/battery_first_usage_date
+    chown root root /sys/class/oplus_chg/battery/battery_ui_cc
+    chown root root /sys/class/oplus_chg/battery/battery_ui_soh
+    chown root root /sys/class/oplus_chg/battery/rechg_soc
+    chown root root /sys/class/oplus_chg/battery/battery_used_flag
+
+on boot
+    chown root root /dev/ufcs_dev
+    chown root root /sys/class/oplus_chg/common/chg_up_limit
+    chown root root /sys/class/oplus_chg/battery/battery_first_usage_date
+    chown root root /sys/class/oplus_chg/battery/battery_ui_cc
+    chown root root /sys/class/oplus_chg/battery/battery_ui_soh
+    chown root root /sys/class/oplus_chg/battery/rechg_soc
+    chown root root /sys/class/oplus_chg/battery/battery_used_flag

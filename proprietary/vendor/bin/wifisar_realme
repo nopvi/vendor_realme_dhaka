@@ -1,0 +1,12 @@
+#!/vendor/bin/sh
+
+apply_sar() {
+
+    cmd="/vendor/bin/iwnpi wlan0 set_5gpw_backoff $1 $2 $3 $4 $5"
+
+    echo "$cmd"
+
+    $cmd
+}
+backoff_power=$(getprop "persist.vendor.wifi.sar" "127 127 127 127 127")
+apply_sar $backoff_power

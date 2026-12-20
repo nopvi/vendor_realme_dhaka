@@ -1,0 +1,26 @@
+{
+    "DataLicense": "LicenseRef-Unisoc-General-1.0",
+    "DataCopyright": "2023 Unisoc (Shanghai) Technologies Co., Ltd.",
+    "id": "TargetBoard",
+    "usecase": {
+        "TargetList": [
+            {
+                "name": "CAMERA_EIS_BOARD_PARAM",
+                "value": "ums9230-6"
+            },
+            {
+                "name": "TARGET_BOARD_CAMERA_MFSR_CAPTURE",
+                "value": "false"
+            },
+            {
+                "name": "TARGET_BOARD_CAMERA_MOTION_PHONE",
+                "value": "false"
+            },
+
+            {
+                "name": "TARGET_BOARD_LMK_CAMERA_POWERHINT",
+                "value": "true"
+            }
+        ]
+    }
+}

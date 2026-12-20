@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<postproc_cfg> 
+  <sensor_name>sc520cs_txd</sensor_name>  
+  <versionid>0x000C0019</versionid>  
+  <scenario_num>36</scenario_num>  
+  <scenario alia="com"> 
+    <id>0x0000000000000000</id>  
+    <postprocfile_num>15</postprocfile_num>  
+    <postprocfile name="TRG_MFNR6_LITE_29957.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="xdr_70002.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_YNR2_29954.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_CNR4_29972.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_BEAUTY12_29973.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_SP_BOKEH2_29961.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_SC_BOKEH_29963.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_D_MASK_29966.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_DP_BOKEH_29967.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_DC_BOKEH_29968.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_SD_MFNR2.0_29960.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_SD_USD2.2_29959.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_SD_LOWLIGHT_29979.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_SD_HIGHRES_29980.xml"> 
+      <param>com</param> 
+    </postprocfile>  
+    <postprocfile name="TRG_SD_ISZ_29981.xml"> 
+      <param>com</param> 
+    </postprocfile> 
+  </scenario>  
+  <scenario alia="cap0_chdr"> 
+    <id>0x0000050005000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="cap0_flash"> 
+    <id>0x0000050002000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="cap0_hdr"> 
+    <id>0x0000050001000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="prv0"> 
+    <id>0x0000010000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="thirdapp_cap0"> 
+    <id>0x000a050000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="thirdapp_prv0"> 
+    <id>0x000a010000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="cap0"> 
+    <id>0x0000050000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="cap0_night"> 
+    <id>0x0000050100000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="prv0_night"> 
+    <id>0x0000010100000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="top_app_faceid_unlock_prv0"> 
+    <id>0x001a010000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="top_app_faceid_register_prv0"> 
+    <id>0x0019010000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="prv0_portrait"> 
+    <id>0x0000010300000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="cap0_portrait"> 
+    <id>0x0000050300000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="prv0_panorama"> 
+    <id>0x0000010400000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="cap0_portrait_hdr"> 
+    <id>0x0000050301000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="qq_cap0"> 
+    <id>0x0002050000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="qq_prv0"> 
+    <id>0x0002010000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="snapchat_cap1"> 
+    <id>0x0005060000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="snapchat_prv1"> 
+    <id>0x0005020000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="thirdapp_prv1"> 
+    <id>0x000a020000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="thirdapp_cap1"> 
+    <id>0x000a060000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="video1"> 
+    <id>0x00000a0000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="instagram_prv1_lls"> 
+    <id>0x0008020007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="instagram_cap1_lls"> 
+    <id>0x0008060007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="tiktok_cap1_lls"> 
+    <id>0x0003060007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="tiktok_prv1_lls"> 
+    <id>0x0003020007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="top_app_faceid_unlock_prv1_lls"> 
+    <id>0x001a020007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="top_app_faceid_unlock_cap1_lls"> 
+    <id>0x001a060007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="facebook_prv1_lls"> 
+    <id>0x0006020007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="facebook_cap1_lls"> 
+    <id>0x0006060007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="whatsapp_prv1_lls"> 
+    <id>0x0007020007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="whatsapp_cap1_lls"> 
+    <id>0x0007060007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="messenger_prv1_lls"> 
+    <id>0x0009020007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario>  
+  <scenario alia="messenger_cap1_lls"> 
+    <id>0x0009060007000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario> 
+  <scenario alia="top_app_facebook_lite_prv0"> 
+    <id>0x001b010000000000</id>  
+    <postprocfile_num>0</postprocfile_num> 
+  </scenario> 
+</postproc_cfg>

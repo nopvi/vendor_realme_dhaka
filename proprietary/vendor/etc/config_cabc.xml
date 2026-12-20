@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <blacklistsymbol>1</blacklistsymbol>
+    <config_CABC0Packages>
+        <item>com.coloros.video</item>
+        <item>com.google.android.apps.photos</item>
+        <item>com.android.camera2</item>
+        <item>com.oplus.camera</item>
+        <item>com.coloros.gallery3d</item>
+        <item>com.android.settings</item>
+        <item>com.realme.maichang</item>
+        <item>com.oppo.engineermode</item>
+        <item>com.android.launcher3</item>
+    </config_CABC0Packages>
+    <!-- liuke@Multimedia 2024/1/09,CABC 1,Add packages here -->
+    <config_CABC1Packages></config_CABC1Packages>
+    <!-- liuke@Multimedia 2024/1/09,CABC 2,Add packages here -->
+    <config_CABC2Packages></config_CABC2Packages>
+    <!-- liuke@Multimedia 2024/1/09,CABC 3,Add packages here -->
+    <config_CABC3Packages></config_CABC3Packages>
+    <config_CABCBrightnessDefaultThreshold>46
+    </config_CABCBrightnessDefaultThreshold>
+	<config_CABCMaxBrightnessThreshold>208
+    </config_CABCMaxBrightnessThreshold>
+    <config_CABCBrightnessThreshold_lcd_td4160_cw_old_mipi_hd>44
+    </config_CABCBrightnessThreshold_lcd_td4160_cw_old_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_td4160_cw_new_mipi_hd>49
+    </config_CABCBrightnessThreshold_lcd_td4160_cw_new_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_hx83108a_lce_mipi_hd>46
+    </config_CABCBrightnessThreshold_lcd_hx83108a_lce_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_hx83108a_boe_mipi_hd>46
+    </config_CABCBrightnessThreshold_lcd_hx83108a_boe_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_icnl9916c_ld_hjc_mipi_hd>50
+    </config_CABCBrightnessThreshold_lcd_icnl9916c_ld_hjc_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_hx83108a_lce_new_mipi_hd>48
+    </config_CABCBrightnessThreshold_lcd_hx83108a_lce_new_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_icnl9916c_inx_mipi_hd>48
+    </config_CABCBrightnessThreshold_lcd_icnl9916c_inx_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_ili9883c_txd_boe_mipi_hd>50
+    </config_CABCBrightnessThreshold_lcd_ili9883c_txd_boe_mipi_hd>
+    <config_CABCBrightnessThreshold_lcd_td4160b_dsjm_boe_mipi_hd>50
+    </config_CABCBrightnessThreshold_lcd_td4160b_dsjm_boe_mipi_hd>
+</root>

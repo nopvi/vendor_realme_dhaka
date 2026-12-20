@@ -1,0 +1,41 @@
+service oppo.engineer-1-0 /vendor/bin/hw/vendor.oppo.engnative.engineer@1.0-service
+    class main
+    user root
+    group system sdcard_rw media_rw audio radio nfc everybody external_storage root
+    interface vendor.oppo.engnative.engineer@1.0::IEngineer default
+
+on property:sys.boot_completed=1
+    # FM Radio device node
+    chmod 0666 /dev/fm
+
+on property:vendor.oppo.quit.atm=true
+    setprop persist.vendor.atm.mdmode normal
+    setprop persist.vendor.meta.connecttype usb
+    setprop persist.vendor.service.atci.atm_mode 0
+    stop meta_tst
+
+on boot
+    chown system root /mnt/vendor/productinfo/GUID
+    chmod 664 /mnt/vendor/productinfo/GUID
+    chown nfc nfc /vendor/bin/NfcFactoryTestAppITVDD
+    chmod 661 /vendor/bin/NfcFactoryTestAppITVDD
+    chown nfc nfc /vendor/bin/pnscr
+    chmod 661 /vendor/bin/pnscr
+    chown nfc nfc /vendor/bin/tdt
+    chmod 661 /vendor/bin/tdt
+
+on cali-fs
+    chown system root /mnt/vendor/productinfo/GUID
+    chmod 664 /mnt/vendor/productinfo/GUID
+
+on property:persist.service.adb.tcp.port=*
+    setprop service.adb.tcp.port ${persist.service.adb.tcp.port}
+
+on property:persist.sys.usb.config=*
+    setprop sys.usb.config ${persist.sys.usb.config}
+
+on property:persist.sys.adb.secure=*
+    setprop ro.adb.secure ${persist.sys.adb.secure}
+
+on property:persist.oppo.engineer.usb.config=*
+    setprop vendor.oppo.engineer.usb.config ${persist.oppo.engineer.usb.config}

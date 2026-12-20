@@ -1,0 +1,6 @@
+ro.product.odm.model=RMX5313
+ro.product.odm.device=RE60BA
+ro.product.odm.name=RMX5313
+ro.odm.build.fingerprint=realme/RMX5313/RE60BA:16/BP2A.250605.031.A3/V.R4T2.1785124159:user/release-keys
+setupwizard.feature.enable_quick_start_flow=true
+setupwizard.feature.enable_quick_enhanced_biometrics_flow=true

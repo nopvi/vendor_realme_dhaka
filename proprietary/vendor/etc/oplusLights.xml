@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+    <mode name="settings_color">
+        <optional_color>
+            <!--天空蓝-浅蓝-深蓝-->
+            <color name="mixed_blue" color="00FFFF,004FFF,0000FF" brightness="AFAFAF" preview_color="#1DE1F0,#00A1FF,#0066FF" stroke_color="#52B3E0">#FFFFF0</color>
+            <!--蓝紫-紫罗兰-紫-->
+            <color name="mixed_red_blueam" color="4819E0,2D00D7,800080" brightness="C8C8C8" preview_color="#6100E6,#9519E0,#D719E0" stroke_color="#5A47FF">#FFFFF1</color>
+            <!--粉色-紫色-紫罗兰-->
+            <color name="mixed_green_blue_yellowam" color="FF0060,800080,2D00D7" brightness="C8C8C8" preview_color="#E549D0,#E63CB9,#821EEB" stroke_color="#1DBACC">#FFFFF2</color>
+            <!--紫罗兰-紫色-红色-->
+            <color name="mixed_yellowgreen_blueam" color="2D00D7,800080,FF0000"  brightness="FFFFFF" preview_color="#E63CB9,#9519E0,#EB3B2F" stroke_color="#5A47FF">#FFFFF3</color>
+            <!--红色-橘色-黄色-->
+            <color name="mixed_cyanblue_purple_blueam" color="FF0000,F75C00,FFD700" brightness="C8C8C8" preview_color="#EB3B2F,#EB8A00,#FEEB18" stroke_color="#EB3B2F">#FFFFF4</color>
+            <!--橘色-黄色-荧光黄-->
+            <color name="mixed_green_blue_yellowam" color="F75C00,FFD700,8AD200" brightness="C8C8C8" preview_color="#EB8A00,#FEEB18,#E0E506" stroke_color="#FF7700">#FFFFF5</color>
+            <!--绿色-荧光绿-青色-->
+            <color name="mixed_green_blue_yellowam" color="00FF00,3C9700,4BC425" brightness="C8C8C8" preview_color="#00FF00,#B9FF16,#0EE6CB" stroke_color="#00BD13">#FFFFF6</color>
+            <!--青蓝-天空蓝-浅蓝-->
+            <color name="mixed_green_blue_yellowam" color="00A34C,40E2D3,004FFF" brightness="C8C8C8" preview_color="#0EE6CB,#1DE1F0,#00A1FF" stroke_color="#1DBACC">#FFFFF7</color>
+
+
+            <color name="white" color="FFFFFF" brightness="00FFC8" inner_color="#EAEAEA" stroke_color="#0066FF">#EFFFFC</color>
+            <color name="light-blue" color="004FFF" brightness="B4B4B4" inner_color="#00A1FF" stroke_color="#00A1FF">#00A1FF</color>
+            <color name="blue" color="0000FF" brightness="0082B2" inner_color="#0066FF" stroke_color="#0066FF">#0066FF</color>
+            <color name="violet" color="800080" brightness="969696" inner_color="#FE4AEC" stroke_color="#FE4AEC">#FE4AEC</color>
+            <color name="red" color="FF0000" brightness="FF00C8" inner_color="#EB3B2F" stroke_color="#EB3B2F">#EB3B2F</color>
+            <color name="green" color="00FF00" brightness="FF00C8" inner_color="#00FF00" stroke_color="#00FF00">#00FF00</color>
+            <color name="yellow" color="FFD700" brightness="FF00C8" inner_color="#FEEB18" stroke_color="#FEEB18">#FEEB18</color>
+            <color name="cyan-blue" color="00A14A" brightness="FF00C8" inner_color="#18F0EC" stroke_color="#18F0EC">#0EE6CB</color>
+            <color name="sky-Blue" color="40E2D3" brightness="FF00C8" inner_color="#1DE1F0" stroke_color="#1DE1F0">#1DE1F0</color>
+        </optional_color>
+    </mode>
+</root>

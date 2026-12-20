@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<whitelist>
+<packagename>com.google.android.apps.nbu.files</packagename>
+<packagename>com.google.android.apps.youtube.music</packagename>
+<packagename>com.realme.as.music</packagename>
+<packagename>com.android.soundrecorder</packagename>
+<packagename>com.oplus.camera</packagename>
+<packagename>com.dts.freefireth</packagename>
+</whitelist>

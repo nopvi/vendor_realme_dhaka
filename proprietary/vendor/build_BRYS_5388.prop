@@ -1,0 +1,7 @@
+ro.product.vendor.model=RMX5388
+ro.product.vendor.device=RE60BA
+ro.product.vendor.name=RMX5388
+ro.vendor.build.fingerprint=realme/RMX5388/RE60BA:16/BP2A.250605.031.A3/V.R4T2.1785124159:user/release-keys
+ro.vendor.oppo.market.name=realme Note 80s
+setupwizard.feature.enable_quick_start_flow=true
+setupwizard.feature.enable_quick_enhanced_biometrics_flow=true

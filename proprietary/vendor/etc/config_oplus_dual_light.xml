@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <version>20240130</version>
+    <dualLightDebug>false</dualLightDebug>
+    <config_dualLightSensorSupport>true</config_dualLightSensorSupport>
+    <config_mainDisplayLightSensorType>android.sensor.light</config_mainDisplayLightSensorType>
+    <config_auxDisplayLightSensorType>com.spreadtrum.rear_als</config_auxDisplayLightSensorType>
+    <config_auxLightSensorLuxLimit>8500.00</config_auxLightSensorLuxLimit>
+</root>

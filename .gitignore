@@ -1,0 +1,6 @@
+/fw_dump/
+__pycache__/
+*.pyc
+AGENTS.md
+CLAUDE.md
+opencode.json

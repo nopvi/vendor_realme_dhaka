@@ -1,0 +1,9 @@
+isp_dev_gamma_info_v1 path = /work/jenkins_dailybuild_slave/000o/workspace/UMS9230_16_latte_M_upgrade_Hash_Build/vendor/vendor/sprd/modules/libcamera/kiface/interface/cam_sys/sprd_isp_2v6.h
+struct isp_dev_gamma_info_v1 {
+	uint32_t update_flag;
+	uint32_t bypass;
+	uint32_t gain_r[ISP_FRGB_GAMMA_PT_NUM_V1];
+	uint32_t gain_g[ISP_FRGB_GAMMA_PT_NUM_V1];
+	uint32_t gain_b[ISP_FRGB_GAMMA_PT_NUM_V1];
+};
+

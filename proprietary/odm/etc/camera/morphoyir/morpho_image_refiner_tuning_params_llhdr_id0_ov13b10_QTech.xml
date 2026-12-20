@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Morpho Image Refiner Parameters Configuration -->
+<!-- Copyright(c) 2021 Morpho China,Inc.  -->
+
+<image_refiner>
+	<!-- Please do not change the prefix Param_V4.1.1_  -->
+	<version   type="string" length="1">Param_V4.1.1_sample_llhdr_20250317_2</version>
+	<camera_id type="int"    length="1">0</camera_id>
+	
+    <params>
+		<hdr>
+				 <iso value="150">					
+            <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">0.8</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">230</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">200</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.55</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		 </iso>	
+
+		<iso value="300">					
+           <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">200</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.55</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.5</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		</iso>	
+
+		<iso value="500">					
+            <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">0.85</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">230</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.5</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		</iso>	
+
+		<iso value="1000">					
+            <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">0.85</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">230</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.5</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		</iso>	
+
+		<iso value="2000">					
+            <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">0.85</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">230</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.5</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		</iso>	
+
+		<iso value="3000">					
+           <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">0.85</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">230</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.5</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		</iso>	
+
+		<iso value="4000">					
+           <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">0.85</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">230</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.5</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		</iso>	
+
+		<iso value="999999">					
+            <hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.2"   length="1">0.85</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.2"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres       type="double" rang="[0.0,1.0]"    default="0.006"   length="1">0.0008</deghost_over_exposure_rate_thres>
+	
+            <lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.000</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.00</face_hb_contrast>
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">180</lb_exposure>
+			<hb_exposure      			type="int"    rang="[0.0,255.0]"  default="0"     length="1">230</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double"   rang="[0,1]"   default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double"   rang="[0,1]"   default="0.6"   length="1">0.5</face_merge_mu>
+			<enable_post_hist_brighten             type="int"        rang="[0,1]"           default="0"      length="1">0</enable_post_hist_brighten>
+			<deghost_shrink_iteration              type="int"        rang="[0,1]"           default="0"      length="1">1</deghost_shrink_iteration>
+			<gamma_high_freq_lce>0.3</gamma_high_freq_lce>
+		</iso>
+		</hdr>
+		<mfnr>
+			<iso value="99"> <!-- <2x gain--> <!-- <20250326-->
+	        <deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.1</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">1.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.1</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.5</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">1.0</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0 </lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理--> 
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.0</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">21</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">0.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">0</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">0.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.0</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+		<iso value="199"> <!-- <4x gain--> <!-- <2025326-->
+	        <deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.1</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">2.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.1</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">1.2</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0 </lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理--> 
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.0</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">21</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">0.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">0</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">0.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.0</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+		<iso value="399"> <!-- <8x gain--> <!-- <20250330-->
+	        <deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.1</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">2.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.1</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">1.5</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0 </lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理--> 
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.0</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">21</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">0.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">0</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">0.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.0</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+
+		<iso value="799"> <!-- <16x gain-->
+	       	<deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.1</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">3.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->	
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.1</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">2.0</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.6</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.3</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理-->
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.0</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">3</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">3.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">1.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">1.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">0</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">6.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.8</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+		<iso value="1199"> <!-- <24x gain--> <!-- <20250326-->
+	       	<deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.1</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">5.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.1</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">1.5</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.6</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.3</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0 </lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理-->
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.0</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">21</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">2.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">2.5</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">2.5</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">1</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">2.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.5</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+		<iso value="1599"> <!-- <32x gain-->
+	       	<deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.1</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">3.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.1</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">2.0</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.6</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.3</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0 </lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理-->
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.1</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">3</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">3.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">3.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">3.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">0</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">3.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.5</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+		<iso value="2399"> <!-- <48x gain-->
+	       	<deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.08</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">4.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.08</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">1.5</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.6</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.3</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理-->
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.1</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">3</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">3.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">3.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">3.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">1</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">4.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.6</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+		<iso value="3199"> <!-- <64x gain-->
+	       	<deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.06</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">4.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.06</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">2.0</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.4</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.2</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理-->
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.2</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">3</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="2.0"    length="1">3.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">3.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">3.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">1</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">2.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.5</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>	
+
+		<iso value="3549">  <!-- <96x gain--> 
+	       	<deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.05</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">4.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.05</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.6</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">2.0</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.4</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.2</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0 </lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理-->
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.1</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">3</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">3.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">4.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">4.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">1</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">2.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.5</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+		<iso value="4799">  <!-- <128x gain--> <!-- <20250326-->
+	       	<deghost_level                         type="double"     rang="[0.0,10.0]"      default="1.2"    length="1">0.05</deghost_level> <!-- 非人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<ghost_nr_level                        type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">4.0</ghost_nr_level> <!-- 非人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+
+			<deghost_level_face                    type="double"     rang="[0.0,10.0]"      default="1.0"    length="1">0.05</deghost_level_face> <!-- 人脸区域多帧融合去噪强度。数值越小，去噪效果越强，但可能鬼影更明显-->
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="0.0"    length="1">1.0</face_nr_level> <!-- 人脸区域鬼影噪声抑制强度。数值越大，对动态场景中产生的鬼影噪声去除效果越强-->
+			<unsharp_ghost_ratio                   type="float"      rang="[0.0,0.5]"       default="0.5"    length="1">0.0</unsharp_ghost_ratio>
+
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.1</unsharp_level> <!-- 全局（全图）基础锐化程度。值越大，整体图像边缘越锐利 -->
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level> <!-- 人脸区域锐化系数。在 unsharp_level 基础上乘以该系数后单独作用于人脸区域。>1：提高人脸锐度；=1：使用全局锐化程度；<1：降低人脸锐度-->
+
+			<!-- 这两个参数形成一个频率选择系统，共同定义锐化算法作用的频率范围，两参数共同创建了一个"频率窗口"，算法只对此窗口内的频率成分应用锐化-->
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.8</unsharp_range_low> <!-- 锐化处理的更精细的高频细节纹理阈值。此值越低，允许更高频细节纹理进行锐化-->
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">2.0</unsharp_range_high> <!-- 锐化处理的大型结构和低频内容阈值。此值越高，允许锐化更多的大型结构和低频内容-->
+
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.4</hfe_level> <!-- 高频增强强度。提升图像中的强边缘和锐利轮廓反差。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.2</lfe_level> <!-- 低频增强强度。提升图像中的微小细节和精细纹理锐度。需要同时设置 low_freq_level 和 high_freq_level 才能生效-->
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_level> <!--局部对比度增强强度。增强图像局部区域内的对比度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lce_eps> <!--局部对比度增强的作用半径参数。控制增强的范围大小。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+			<lce_face_level                        type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0 </lce_face_level> <!--人脸区域局部对比度增强强度。通常由平台亮度模块调整，不建议在这里修改，修改一定要与AE调试商量-->
+
+			<unsharp_white_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_white_level>
+            <unsharp_black_level  	               type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</unsharp_black_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</unsharp_noise_level> <!--锐化降噪强度。抑制锐化过程中可能放大的噪点，平衡锐化效果和噪声-->
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder> <!--亮度通道人工添加噪点强度。为过度平滑的图像添加均匀颗粒感，增加质感-->
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode> <!--人工噪点模式选择。0: 均匀分布噪点；1: 高斯分布噪点。不同模式产生不同的颗粒质感-->
+
+            <!-- 这是基于空间域的降噪处理-->
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.1</y_nr_level> <!-- 亮度通道(Y)降噪强度。值越大，降噪效果越强，但可能导致细节丢失-->
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">3</y_nr_radius>	<!-- 亮度降噪的邻域像素数量。控制参与降噪计算的范围，值越大，降噪范围越广，但图像可能更模糊-->
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">3.0</dark_nr_level>  <!-- 暗区降噪强度。专门针对图像暗部区域的噪点进行额外处理。需要开启 y_nr_level 或 c_nr_level 才能生效-->
+			<c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">0.0</c_nr_level>	<!-- 色度通道(C)降噪强度。值越大，色彩噪点抑制越强，但可能导致色彩细节丢失，尽量选用平台CNR后处理-->
+            <c_nr_times           		           type="int"        rang="[0,5]"           default="0"      length="1">0</c_nr_times>  <!-- 色度降噪金字塔层数。控制色度降噪的尺度范围，值越大，处理的色彩尺度范围越广，尽量选用平台CNR后处理-->
+
+			<!-- 这是基于频率域的降噪处理-->
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">5.0</low_freq_level> <!-- 低频降噪强度。减少图像中大范围的噪声波动，影响大型结构和整体形态-->
+			<high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">5.0</high_freq_level> <!-- 高频降噪强度。减少图像中细小的噪声颗粒，影响细节纹理和边缘清晰度-->
+			<high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">1</high_freq_level_0> <!-- 高频降噪模式。0: 适用于平坦区域无明显高频噪声情况；1: 强力去除平坦区域的大颗粒噪声-->
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="0"      length="1">3.0</round_nr_level> <!-- 四角区域降噪强度。专门用于处理图像四角区域的噪点，这些区域通常受光学暗角影响噪点更明显-->
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.5</round_nr_radius> <!-- 四角降噪范围参数。控制从图像边缘向中心的降噪渐变距离，值越大，降噪影响区域越大，可能覆盖更多图像区域。设置为最大值10.0时接近全图降噪效果-->
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</darkspike_nr_level> <!-- 暗脉冲噪声降噪强度。用于去除多帧融合后图像中的大颗粒暗噪点-->
+            <merge_darkspike_nr_level              type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">3.5</merge_darkspike_nr_level> <!-- 预融合暗脉冲噪声降噪强度。在融合前对每一帧输入图像进行大颗粒噪声处理，适用于夜景等高噪声场景-->
+			<nlm_level                             type="double"     rang="[0.0,10.0]"      default="0.0"    length="1">0.0</nlm_level> <!-- 非局部均值降噪强度。通过搜索相似块进行高质量降噪，仅建议在极低光环境下使用，会显著增加计算量-->
+		</iso>
+
+
+		</mfnr>
+    </params>
+</image_refiner>

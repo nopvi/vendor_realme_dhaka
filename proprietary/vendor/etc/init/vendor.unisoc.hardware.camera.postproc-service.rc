@@ -1,0 +1,7 @@
+service camerapostproc  /vendor/bin/hw/vendor.unisoc.hardware.camera.postproc-service
+    class hal
+    user cameraserver
+    group camera radio input drmrpc system
+    ioprio rt 4
+    capabilities SYS_NICE
+    task_profiles CameraServiceCapacity CameraServicePerformance TopIoPriority
